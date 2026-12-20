@@ -64,10 +64,10 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % DOCUMENT: Create the head of the document
 
-\AtBeginDocument{                     % Begin document
+\AddToHook{begindocument/end}{        % Begin document (after hyperref is ready)
   \printname                        % Print the name specified with \name
   \begingroup
-    \raggedright\noindent%
+        \raggedright\parfillskip=0pt\noindent%
     \@ifundefined{@addressone}{}{%
       \printaddress{\@addressone}%
       \@ifundefined{@addresstwo}{}{\\}}

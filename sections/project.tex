@@ -1,56 +1,67 @@
 % !TeX root = ../resume.tex
-\begin{rSection}{Project}
+\Needspace{12\baselineskip}
+\begin{rSection}{Projects}
   \begin{rSubsection}
     {Google Summer of Code Contributor, Intel OpenVINO Toolkit}
     {Summer 2026}
     {Project: \href{https://github.com/johyeongseob/gsoc-2026}{Agentic Edge AI System for Predictive Maintenance using OpenVINO}}
     {}
-    \item Built a unified AI chat interface, structured data querying, and a modular OpenVINO inference pipeline.
+    \item Unified the chat interface, extended SQL queries to sensor data, and modularized OpenVINO inference.
     \item Added five industrial use cases supporting image, sensor, audio-text, and raster-text data.
+    \item Merged \href{https://github.com/intel/predictive-maintenance-pipeline/pulls?q=is:pr+author:johyeongseob+is:merged}{five pull requests} into Intel's repository under the mentorship of three Intel engineers.
   \end{rSubsection}
 
   \begin{rSubsection}
-    {YOLO11n Deployment and Inference Optimization}
-    {Summer 2026}
-    {Project: \href{https://github.com/johyeongseob/object-detection-python-cpp}{Person Detection in C++ with OpenVINO}}
+    {Open-Source Contributions to Physical AI}
+    {Sep. 2026 -- Present}
+    {Projects: \href{https://github.com/huggingface/lerobot}{Hugging Face LeRobot}, \href{https://github.com/open-edge-platform/physical-ai-studio}{Physical AI Studio}, \href{https://github.com/openvinotoolkit/physicalai}{OpenVINO physicalai}}
+    {}
+    \item Masked padded-action losses in LeRobot (\href{https://github.com/huggingface/lerobot/pull/5106}{\#5106}, \href{https://github.com/huggingface/lerobot/pull/5108}{\#5108}) and Physical AI Studio (\href{https://github.com/open-edge-platform/physical-ai-studio/pull/1288}{\#1288}).
+    \item Added explicit image-layout support to inference preprocessing in physicalai (\href{https://github.com/openvinotoolkit/physicalai/pull/285}{\#285}).
+  \end{rSubsection}
+
+  \begin{rSubsection}
+    {Robot Policy Training and Deployment}
+    {Nov. 2026}
+    {Project: \href{https://github.com/johyeongseob/intel-ai-summit-seoul-2026/tree/HEAD/hands-on}{ACT Pick-and-Place with Physical AI Studio and OpenVINO}}
+    {}
+    \item Built a MuJoCo scene and scripted demonstrator to record 50 episodes without robot hardware.
+    \item Trained ACT on an Intel iGPU and deployed it with OpenVINO, reaching 70\% success in simulation.
+  \end{rSubsection}
+
+  \begin{rSubsection}
+    {Vision-Language-Action Model Fine-Tuning}
+    {Oct. 2026}
+    {Project: \href{https://github.com/johyeongseob/hacktoberfest-2026}{Two-Item Sequential Pick-and-Place with SmolVLA}}
+    {}
+    \item Fine-tuned SmolVLA (450M) on 310 simulated demos to place two items in a requested order.
+    \item Raised success from 2\% to 40\% by marking the target item with a ground-truth box in camera images.
+  \end{rSubsection}
+
+  \begin{rSubsection}
+    {YOLO11n Deployment and Inference Optimization}    {Summer 2026}
+    {Project: \href{https://github.com/johyeongseob/person-detection-python-cpp}{Person Detection in C++ with OpenVINO}}
     {}
     \item Implemented person-detection pipelines using C++/OpenVINO on an Intel iGPU.
     \item Achieved 5.10$\times$ faster model inference and 2.08$\times$ higher throughput than the PyTorch CPU baseline.
   \end{rSubsection}
 
   \begin{rSubsection}
-    {Samsung Collegiate Programming Challenge}
-    {Summer 2025}
-    {AI Competition: \href{https://dacon.io/competitions/official/236500/overview/}{Multimodal AI for Everyday Photo Understanding}}
-    {}
-    \item Proposed a CLIP/SigLIP-based ensemble model for multimodal image-text classification.
-    \item Achieved 71\% test accuracy and ranked 41st out of 242 participants (Top 50 finalist).
-  \end{rSubsection}
-
-  \begin{rSubsection}
-    {LG Display Industry--Academic Collaboration}
-    {Mar. 2024 -- Feb. 2025}
-    {Project: Multi-Illumination Defect Classification for Display Panel Inspection}
-    {}
-    \item Developed a multi-illumination defect classification algorithm for display panel inspection.
-    \item Achieved a 98.5\% defect detection rate across 195 defective samples.
-  \end{rSubsection}
-
-  \begin{rSubsection}
-    {LG Aimers}
-    {Winter 2024}
-    {AI Competition: \href{https://lgaimers.ai/}{B2B Sales Opportunity Prediction}}
-    {}
-    \item Developed a binary classification model to predict B2B sales opportunities from MQL data.
-    \item Benchmarked 10+ ML models (e.g., XGBoost, LightGBM) for B2B sales opportunity prediction.
-  \end{rSubsection}
-
-  \begin{rSubsection}
-    {Autonomous Robot Navigation}
+    {Autonomous Obstacle Avoidance with ROS2}
     {Spring 2023}
-    {Dongguk University Course Project (\href{https://mecha.dongguk.edu/page/576}{MEC4092-01})}
+    {Dongguk University Course Project: \href{https://github.com/johyeongseob/autonomous_robot}{Autonomous Robot} (MEC4092-01)}
     {}
-    \item Developed a ROS2-based autonomous navigation system on a TurtleBot3 with NVIDIA Jetson Nano.
-    \item Integrated LiDAR, ultrasonic, and IMU sensors and validated navigation in a real-world environment.
+    \item Developed ROS2 nodes for obstacle avoidance on a TurtleBot3 with NVIDIA Jetson Nano.
+    \item Used LiDAR, ultrasonic, and IMU sensors and tested the robot in a real-world environment.
   \end{rSubsection}
+  
+  % \begin{rSubsection}
+  %   {Samsung Collegiate Programming Challenge}
+  %   {Summer 2025}
+  %   {AI Competition: \href{https://dacon.io/competitions/official/236500/overview/}{Multimodal AI for Everyday Photo Understanding}}
+  %   {}
+  %   \item Proposed a CLIP/SigLIP-based ensemble model for multimodal image-text classification.
+  %   \item Achieved 71\% test accuracy and ranked 41st out of 242 participants (Top 50 finalist).
+  % \end{rSubsection}
+
 \end{rSection}
