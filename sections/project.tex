@@ -9,6 +9,7 @@
     \item Unified the chat interface, extended SQL queries to sensor data, and modularized OpenVINO inference.
     \item Added five industrial use cases supporting image, sensor, audio-text, and raster-text data.
     \item Merged \href{https://github.com/intel/predictive-maintenance-pipeline/pulls?q=is:pr+author:johyeongseob+is:merged}{five pull requests} into Intel's repository under the mentorship of three Intel engineers.
+    \item Refactored sensor inference and late-fusion code that Intel later ported into \href{https://github.com/open-edge-platform/metro-ai-suite/blob/main/agentic-predictive-maintenance-pipeline/services/detection-service/src/utility/fusion.py}{Metro AI Suite}. 
   \end{rSubsection}
 
   \begin{rSubsection}
@@ -39,11 +40,13 @@
   \end{rSubsection}
 
   \begin{rSubsection}
-    {YOLO11n Deployment and Inference Optimization}    {Summer 2026}
-    {Project: \href{https://github.com/johyeongseob/person-detection-python-cpp}{Person Detection in C++ with OpenVINO}}
+    {Real-Time Person Detection on Intel iGPU}
+    {Summer -- Dec. 2026}
+    {Project: \href{https://github.com/johyeongseob/person-detection-python-cpp}{Person Detection with C++, OpenVINO, and GStreamer} $\cdot$ \href{https://johyeongseob.com/person-detection-python-cpp/}{Web Demo}}
     {}
-    \item Implemented person-detection pipelines using C++/OpenVINO on an Intel iGPU.
-    \item Achieved 5.10$\times$ faster model inference and 2.08$\times$ higher throughput than the PyTorch CPU baseline.
+    \item Ported YOLO11n image detection to C++/OpenVINO: 5.10$\times$ faster on iGPU than PyTorch on CPU.
+    \item Optimized a GStreamer video pipeline on Intel iGPU: 211.9 $\rightarrow$ 501.6 FPS at 1080p (2.37$\times$).
+    \item Benchmarked vs.\ DL Streamer, added RTSP input (latency 175 $\rightarrow$ 46 ms) and a JavaScript demo.
   \end{rSubsection}
 
   \begin{rSubsection}
