@@ -2,22 +2,18 @@
 \Needspace{8\baselineskip}
 \begin{rSection}{Projects}
   \begin{rSubsection}
-    {Robot Policy Training and Deployment}
-    {Nov. 2026}
-    {Project: \href{https://github.com/johyeongseob/intel-ai-summit-seoul-2026/tree/HEAD/hands-on}{ACT Pick-and-Place with Physical AI Studio and OpenVINO}}
+    {Vision-Language-Action (VLA) and Robot Policies}
+    {Summer -- Dec. 2026}
+    {Projects: \href{https://github.com/johyeongseob/intel-ai-summit-seoul-2026/tree/HEAD/hands-on}{ACT Pick-and-Place} $\cdot$ \href{https://github.com/johyeongseob/hacktoberfest-2026}{SmolVLA Pick-and-Place} $\cdot$ \href{https://github.com/johyeongseob/rt-1-onnx}{RT-1 on ONNX Runtime and OpenVINO}}
     {}
-    \item Built a MuJoCo scene and scripted demonstrator to record 50 episodes without robot hardware.
-    \item Trained ACT on an Intel iGPU and deployed it with OpenVINO, reaching 70\% success in simulation.
+    \item Trained \textbf{ACT} on 50 scripted demos on an Intel iGPU: 70\% pick-and-place success with OpenVINO.
     \item Published a \href{https://medium.com/open-edge-platform/how-to-train-and-run-an-act-robot-policy-at-the-edge-physical-ai-studio-mujoco-and-openvino-on-3555f13f472d}{step-by-step tutorial} in the Open Edge Platform publication on Medium.
-  \end{rSubsection}
-
-  \begin{rSubsection}
-    {Vision-Language-Action Model Fine-Tuning}
-    {Oct. 2026}
-    {Project: \href{https://github.com/johyeongseob/hacktoberfest-2026}{Two-Item Sequential Pick-and-Place with SmolVLA}}
-    {}
-    \item Fine-tuned SmolVLA (450M) on 310 simulated demos to place two items in a requested order.
+    \par\vspace{4pt}
+    \item Fine-tuned \textbf{SmolVLA} (450M) on 310 demos to place two LIBERO-Object items in a requested order.
     \item Raised success from 2\% to 40\% by marking the target item with a ground-truth box in camera images.
+    \par\vspace{4pt}
+    \item Converted Google's \textbf{RT-1} policy to ONNX with actions identical to TensorFlow on 100 robot episodes.
+    \item Cut RT-1 latency from 86.2 ms (ONNX Runtime, CPU) to 15.0 ms (OpenVINO, iGPU), 5.7$\times$ faster.
   \end{rSubsection}
 
   \begin{rSubsection}
